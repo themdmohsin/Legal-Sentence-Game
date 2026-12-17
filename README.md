@@ -45,3 +45,6 @@ Corpus, objectives and held-out examples are in app/corpus.py. The predictor is 
 
 Base checkpoint: https://huggingface.co/gpt2
 
+## Explore the implementation
+
+Start with the [application entry point](app/cli.py) to follow a request through the program. The automated examples cover [game](tests/test_game.py).
